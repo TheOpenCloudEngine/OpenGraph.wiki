@@ -1,0 +1,1 @@
+    me._RENDERER._CANVAS.connect(element, targetElement);
