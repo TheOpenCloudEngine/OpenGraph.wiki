@@ -83,8 +83,8 @@ OG.messages = {
         'inclusive'					: '포괄적',
         'format'					: '형식'               
                 
-                
-                
-                
 };
 ```
+
+
+OG.handler.EventHandler내에 존재하는 enableRootContextMenu에서부터 makeFormat function까지 한글로 되어 있는 부분을 수정한다
